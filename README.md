@@ -4,7 +4,6 @@
 
 <div align="center">
   <i>Building tools that actually work. Currently exploring Rust and low-level programming.</i><br/>
-  <b>⚠️ Taking a short break - still feeling sick.</b>
 </div>
 
 <br />
