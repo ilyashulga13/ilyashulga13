@@ -10,7 +10,7 @@
 
 ### 📝 Notes
 
-> *"Still fighting a cold. Just resting and reading the Rust Book when I have the energy."*
+> *"Just resting and reading the Rust Book when I have the energy."*
 
 ---
 
