@@ -3,6 +3,7 @@
 </div>
 
 <div align="center">
+  <h3>❄️ Happy December 1st! Winter has arrived! ❄️</h3>
   <i>Building tools that actually work. Currently exploring Rust and low-level programming.</i><br/>
 </div>
 
