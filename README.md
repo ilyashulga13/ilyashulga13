@@ -193,6 +193,4 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 
   <p><i>Keep building. Keep learning. Keep exploring.</i></p>
 
-  <sub>Made with curiosity and a little bit of code.</sub>
-
 </div>
