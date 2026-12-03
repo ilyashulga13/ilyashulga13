@@ -1,104 +1,161 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8C00,100:FF4500&height=180&section=header&text=2bytes&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20C%2B%2B%2FC%23%20Enthusiast&descAlignY=58&descSize=16" width="100%" alt="Header" />
-</div>
 
 <div align="center">
-  <h3>❄️ Happy December 1st! Winter has arrived! ❄️</h3>
-  <i>Building tools that actually work. Currently exploring Rust and low-level programming.</i><br/>
+
+  <img src="./assets/winter-banner.gif" width="100%" alt="Winter night with falling snow"/>
+
+  <h2>🔴 🟡 🟢 🔵 🟣 🟠 🔴 🟡 🟢 🔵 🟣 🟠</h2>
+
+  <h3>❄️ Building things from the ground up. ❄️</h3>
+
+  <p>
+    Software developer interested in systems programming, low-level development<br/>
+    and creating useful tools. Currently learning Rust.
+  </p>
+
+  <p>🎄 ✨ ☃️ ✨ 🎄 ✨ ☃️ ✨ 🎄</p>
+
 </div>
-
-<br />
-
-### 📝 Notes
-
-> *"Just resting and reading the Rust Book when I have the energy."*
 
 ---
 
-### 🛠 Featured Projects
+## ❄️ `$ whoami`
 
-<table width="100%" style="border-collapse: collapse;">
-  <tr>
-    <td width="48%" valign="top">
-      <h3 style="margin-bottom: 5px;"><a href="https://github.com/ilyashulga13/RepoMedic">RepoMedic</a></h3>
-      <p style="font-size: 14px; color: #8b949e; margin-top: 0;">A CLI tool that checks the health of your GitHub repository and gives it a score out of 100. Published on NuGet!</p>
-      <img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" height="24" alt="C# .NET" />
-    </td>
-    <td width="4%" valign="top"></td>
-    <td width="48%" valign="top">
-      <h3 style="margin-bottom: 5px;"><a href="https://github.com/ilyashulga13/rust-journey">rust-journey</a></h3>
-      <p style="font-size: 14px; color: #8b949e; margin-top: 0;">My journey learning Rust from scratch. Tracking progress through the official Rust book and building projects.</p>
-      <img src="https://skillicons.dev/icons?i=rust&theme=dark" height="24" alt="Rust" />
-    </td>
-  </tr>
-</table>
+```text
+Name       : 2bytes
+Role       : Software Developer
+Interests  : Systems programming, CLI tools, low-level development
+Learning   : Rust
+Languages  : C, C++, C#, Rust
+Philosophy : Understand how things work. Build them yourself.
+```
+
+I enjoy building tools, exploring the low-level side of programming, and learning by creating real projects.
+
+<div align="center">
+
+  🔴 🟡 🟢 🔵 🟣 🟠 🔴 🟡 🟢 🔵 🟣 🟠
+
+</div>
+
+## 🎁 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/ilyashulga13/RepoMedic">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ilyashulga13&repo=RepoMedic&theme=github_dark&hide_border=true&title_color=FF8C00&icon_color=FF8C00" width="49%" alt="RepoMedic"/>
+</a>
+<a href="https://github.com/ilyashulga13/rust-journey">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ilyashulga13&repo=rust-journey&theme=github_dark&hide_border=true&title_color=FF8C00&icon_color=FF8C00" width="49%" alt="Rust Journey"/>
+</a>
+
+</div>
+
+### 🩺 [RepoMedic](https://github.com/ilyashulga13/RepoMedic)
+
+A CLI tool written in C# that checks GitHub repository health and calculates a score out of 100.
+
+- Repository quality checks
+- Configurable through `.repomedic.json`
+- Pro mode for automation
+- Published on NuGet
+
+**Tech:** C# · .NET · Octokit
+
+### 🦀 [rust-journey](https://github.com/ilyashulga13/rust-journey)
+
+My journey learning Rust from scratch.
+
+- Working through the official Rust Book
+- Exploring ownership, borrowing and memory safety
+- Building projects along the way
+
+**Tech:** Rust
 
 ---
 
-### ❤️ My Favorite Languages
+<div align="center">
+
+  🎄 ✨ 🔴 ✨ 🟢 ✨ 🔵 ✨ 🟡 ✨ 🎄
+
+</div>
+
+## 🧡 Languages & Technologies
+
+### Favorite languages
 
 <div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cs,cpp,rust&theme=dark" alt="My Favorite Languages" height="35" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust&theme=dark" alt="Favorite languages"/>
+</div>
+
+### Tools & technologies
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=dotnet,python,js,html,css,git,docker,bash,powershell,vscode,visualstudio&theme=dark" alt="Tech stack"/>
+</div>
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=ilyashulga13&show_icons=true&theme=github_dark&hide_border=true&title_color=FF8C00&icon_color=FF8C00&text_color=C9D1D9&bg_color=0D1117" height="170" alt="GitHub statistics"/>
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyashulga13&layout=compact&theme=github_dark&hide_border=true&title_color=FF8C00&text_color=C9D1D9&bg_color=0D1117&hide=html,css,javascript&size_weight=0.5&count_weight=0.5" height="170" alt="Top languages"/>
+
+  <br/><br/>
+
+  <img src="https://streak-stats.demolab.com?user=ilyashulga13&theme=github-dark-blue&hide_border=true&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00" width="65%" alt="GitHub streak"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+  <img src="https://raw.githubusercontent.com/ilyashulga13/ilyashulga13/output/snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+
+</div>
+
+---
+
+## ⛄ Currently
+
+- 📖 Learning Rust and working through the Rust Book.
+- ⚙️ Exploring systems programming and low-level concepts.
+- 🛠️ Improving my existing projects.
+- 💡 Building software to understand how things work internally.
+
+---
+
+## 📫 Find me
+
+<div align="center">
+
+  <a href="https://github.com/ilyashulga13">
+    <img src="https://img.shields.io/badge/GitHub-ilyashulga13-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <br/>
-  <i style="font-size: 13px; color: #8b949e;">I absolutely love the C family and Rust.</i>
-</div>
 
----
-
-### 🚀 Tech Stack
-
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cs,cpp,rust,python,js,html,css,git,docker,bash,powershell&theme=dark" alt="My Skills" />
+  <a href="https://github.com/ilyashulga13/RepoMedic">
+    <img src="https://img.shields.io/badge/Project-RepoMedic-FF8C00?style=for-the-badge&logo=github&logoColor=white" alt="RepoMedic"/>
   </a>
-</div>
 
----
+  <br/><br/>
 
-### 📊 GitHub Overview
+  <img src="https://komarev.com/ghpvc/?username=ilyashulga13&color=FF8C00&style=flat-square&label=PROFILE+VISITORS" alt="Profile views"/>
 
-<div align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=ilyashulga13&show_icons=true&theme=dark&title_color=FF8C00&icon_color=FF8C00&text_color=FFFFFF&bg_color=0D1117&hide_border=true" alt="GitHub Stats" width="48%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ilyashulga13&layout=compact&theme=dark&title_color=FF8C00&text_color=FFFFFF&bg_color=0D1117&hide_border=true&hide=html,css,javascript&size_weight=0.5&count_weight=0.5" alt="Top Languages" width="48%" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=ilyashulga13&theme=dark&ring=FF8C00&fire=FF8C00&currStreakNum=FFFFFF&currStreakLabel=FF8C00&sideNums=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&border=FF8C00&hide_border=true" alt="GitHub Streak" width="60%" />
-</div>
-
-<br />
-
-### ⏳ Year Progress
-
-<div align="center">
-  <img src="https://awesometime.vercel.app/api?type=year-progress&theme=dark&color=FF8C00" alt="Year Progress" width="60%" />
-</div>
-
-<br />
-
-### 🐍 Contribution History
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ilyashulga13/ilyashulga13/output/snake-dark.svg" alt="Snake animation" width="100%" />
 </div>
 
 ---
 
 <div align="center">
-  <a href="https://www.nuget.org/packages/RepoMedic">
-    <img src="https://img.shields.io/badge/NuGet-RepoMedic-FF8C00?style=for-the-badge&logo=nuget&logoColor=white" alt="NuGet" />
-  </a>
-  <a href="https://github.com/ilyashulga13/RepoMedic/issues">
-    <img src="https://img.shields.io/badge/Contact-Open_an_Issue-FF8C00?style=for-the-badge&logo=github&logoColor=white" alt="Contact" />
-  </a>
-</div>
 
-<br />
+  <h3>🎄 Happy Holidays! ❄️</h3>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=ilyashulga13&color=FF8C00&style=for-the-badge" alt="Profile Views" />
+  <p><i>Always learning. Always building.</i></p>
+
+  <h2>🔴 🟡 🟢 🔵 🟣 🟠 🔴 🟡 🟢 🔵 🟣 🟠</h2>
+
 </div>
