@@ -1,9 +1,11 @@
 
 <div align="center">
 
+  <img src="./assets/christmas-lights.gif" width="100%" alt="Christmas lights"/>
+
   <img src="./assets/2bytes-winter-banner.gif" width="100%" alt="Winter night with falling snow"/>
 
-  <h2>🔴 🟡 🟢 🔵 🟣 🟠 🔴 🟡 🟢 🔵 🟣 🟠</h2>
+  <h1>Hey, I'm 2bytes 👋</h1>
 
   <h3>Building things from the ground up.</h3>
 
@@ -12,7 +14,7 @@
     low-level development and creating useful tools.
   </p>
 
-  <p>❄️ &nbsp; Currently learning Rust &nbsp; ❄️</p>
+  <p>❄️ Currently learning Rust · Exploring systems programming ❄️</p>
 
 </div>
 
@@ -22,127 +24,162 @@
 
 ```text
 Name       : 2bytes
-Role       : Software Developer
-Interests  : Systems programming, CLI tools, low-level development
-Learning   : Rust
-Languages  : C, C++, C#, Rust
-Mindset    : Learn by building. Understand the details.
+Focus      : Software Development
+Interests  : Systems Programming, Low-level Development
+Languages  : C, C++, C#, Rust, JavaScript, Java
+Web        : HTML, CSS
+Scripting  : PowerShell, Bash
+Tools      : Docker, Git, GitHub
+Goal       : Build useful things and understand how they work
 ```
 
-I enjoy exploring how software works under the hood and turning what I learn into practical projects.
+I'm a developer who enjoys understanding how things work under the hood.
 
-<div align="center">
+I like experimenting with programming languages, exploring low-level concepts and building tools that solve real problems.
 
-  ❄️　✨　❄️　✨　❄️
+I believe the best way to learn is to build something, break it, understand why it broke, and make it better.
 
-</div>
+---
 
-## 🎁 Featured Projects
+## `$ ls ./projects`
 
-<div align="center">
+### Featured Projects
 
-<a href="https://github.com/ilyashulga13/RepoMedic">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ilyashulga13&repo=RepoMedic&theme=github_dark&hide_border=true&title_color=FF8C00&icon_color=FF8C00" width="49%" alt="RepoMedic"/>
-</a>
-<a href="https://github.com/ilyashulga13/rust-journey">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ilyashulga13&repo=rust-journey&theme=github_dark&hide_border=true&title_color=FF8C00&icon_color=FF8C00" width="49%" alt="Rust Journey"/>
-</a>
+#### 🩺 RepoMedic
 
-</div>
+[![Repository](https://img.shields.io/badge/Repository-FF8C00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ilyashulga13/RepoMedic)
+[![NuGet](https://img.shields.io/nuget/v/RepoMedic?style=flat-square&color=FF8C00&label=NuGet)](https://www.nuget.org/packages/RepoMedic)
 
-### 🩺 [RepoMedic](https://github.com/ilyashulga13/RepoMedic)
+A CLI tool that checks GitHub repository health and evaluates how ready a project is for open source.
 
-A C# CLI tool that checks GitHub repository health and gives it a score out of 100.
+- Repository health score out of 100
+- Checks important repository files
+- Custom configuration with `.repomedic.json`
+- Pro mode for automation
 
-- Checks important repository files and settings
-- Supports custom configuration through `.repomedic.json`
-- Includes a Pro mode for automation
-- Published on NuGet
+**Built with:** C# · .NET · Octokit
 
-`C#` · `.NET` · `Octokit`
+#### 🦀 rust-journey
 
-### 🦀 [rust-journey](https://github.com/ilyashulga13/rust-journey)
+[![Repository](https://img.shields.io/badge/Repository-FF8C00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ilyashulga13/rust-journey)
 
-A place where I document my progress learning Rust.
+My learning journey with Rust. A collection of experiments, exercises and notes while studying the language.
 
 - Following the official Rust Book
-- Practicing ownership and borrowing
-- Exploring memory safety and systems programming
+- Learning ownership and borrowing
+- Exploring memory safety
+- Practicing systems programming
 
-`Rust`
-
----
-
-## 🧡 Languages & Technologies
-
-**Languages**
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust&theme=dark" alt="Programming languages"/>
-
-</div>
-
-**Tools & technologies**
-
-<div align="center">
-
-  <img src="https://skillicons.dev/icons?i=dotnet,python,js,html,css,git,docker,bash,powershell,vscode,visualstudio&theme=dark" alt="Tools and technologies"/>
-
-</div>
+**Built with:** Rust
 
 ---
 
-## 📊 GitHub Statistics
+## `$ cat languages.txt`
+
+### Programming Languages
 
 <div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=ilyashulga13&show_icons=true&theme=github_dark&hide_border=true&title_color=FF8C00&icon_color=FF8C00&text_color=C9D1D9&bg_color=0D1117" height="170" alt="GitHub statistics"/>
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyashulga13&layout=compact&theme=github_dark&hide_border=true&title_color=FF8C00&text_color=C9D1D9&bg_color=0D1117&hide=html,css,javascript&size_weight=0.5&count_weight=0.5" height="170" alt="Top languages"/>
-
-  <br/><br/>
-
-  <img src="https://streak-stats.demolab.com?user=ilyashulga13&theme=github-dark-blue&hide_border=true&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00" width="65%" alt="GitHub streak"/>
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,js,java&theme=dark" alt="C, C++, C#, Rust, JavaScript and Java"/>
 
 </div>
 
----
-
-## 🐍 Contribution Activity
+### Web Technologies
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/ilyashulga13/ilyashulga13/output/snake-dark.svg" width="100%" alt="Contribution snake animation"/>
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML and CSS"/>
+
+</div>
+
+### Scripting
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=powershell,bash&theme=dark" alt="PowerShell and Bash"/>
+
+</div>
+
+### Technologies & Tools
+
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=docker,dotnet,git,github,visualstudio,vscode,linux&theme=dark" alt="Docker, .NET, Git, GitHub, Visual Studio, VS Code and Linux"/>
 
 </div>
 
 ---
 
-## ⛄ What I'm working on
+## `$ github --stats`
 
-- Learning Rust and exploring systems programming.
-- Improving my existing projects.
-- Understanding memory management and low-level concepts.
-- Building things to learn how they work internally.
+<div align="center">
+
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=ilyashulga13&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF8C00&icon_color=FF8C00&text_color=c9d1d9"
+    height="165"
+    alt="GitHub statistics"
+  />
+
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyashulga13&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF8C00&text_color=c9d1d9"
+    height="165"
+    alt="Most used languages"
+  />
+
+  <br/>
+
+  <img
+    src="https://streak-stats.demolab.com?user=ilyashulga13&hide_border=true&background=0D1117&ring=FF8C00&fire=FF8C00&currStreakLabel=FF8C00&currStreakNum=FFFFFF&sideLabels=C9D1D9&sideNums=FFFFFF&dates=888888"
+    alt="GitHub contribution streak"
+  />
+
+</div>
 
 ---
 
-## 📫 Find me
+## `$ git log --contributions`
+
+<div align="center">
+
+  <img
+    src="https://raw.githubusercontent.com/ilyashulga13/ilyashulga13/output/snake-dark.svg"
+    width="100%"
+    alt="GitHub contribution snake"
+  />
+
+</div>
+
+---
+
+## `$ currently`
+
+- 🦀 Learning Rust and systems programming.
+- 🔧 Improving my C# and .NET skills.
+- 🐳 Exploring Docker and containerization.
+- 🧠 Exploring how software works under the hood.
+- 🛠️ Building and maintaining personal projects.
+
+---
+
+## `$ find-me`
 
 <div align="center">
 
   <a href="https://github.com/ilyashulga13">
-    <img src="https://img.shields.io/badge/GitHub-ilyashulga13-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 
   <a href="https://github.com/ilyashulga13/RepoMedic">
-    <img src="https://img.shields.io/badge/Project-RepoMedic-FF8C00?style=for-the-badge&logo=github&logoColor=white" alt="RepoMedic"/>
+    <img src="https://img.shields.io/badge/RepoMedic-FF8C00?style=for-the-badge&logo=github&logoColor=white" alt="RepoMedic"/>
+  </a>
+
+  <a href="https://www.nuget.org/packages/RepoMedic">
+    <img src="https://img.shields.io/badge/NuGet-004880?style=for-the-badge&logo=nuget&logoColor=white" alt="NuGet"/>
   </a>
 
   <br/><br/>
 
-  <img src="https://komarev.com/ghpvc/?username=ilyashulga13&color=FF8C00&style=flat-square&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=ilyashulga13&style=flat-square&color=FF8C00&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
@@ -150,10 +187,12 @@ A place where I document my progress learning Rust.
 
 <div align="center">
 
+  <img src="./assets/christmas-lights.gif" width="100%" alt="Christmas lights"/>
+
   <h3>❄️ Happy Holidays! 🎄</h3>
 
-  <p><i>Always learning. Always building.</i></p>
+  <p><i>Keep building. Keep learning. Keep exploring.</i></p>
 
-  <h2>🔴 🟡 🟢 🔵 🟣 🟠</h2>
+  <sub>Made with curiosity and a little bit of code.</sub>
 
 </div>
