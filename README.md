@@ -1,24 +1,24 @@
 
 <div align="center">
 
-  <img src="./assets/winter-banner.gif" width="100%" alt="Winter night with falling snow"/>
+  <img src="./assets/2bytes-winter-banner.gif" width="100%" alt="Winter night with falling snow"/>
 
   <h2>🔴 🟡 🟢 🔵 🟣 🟠 🔴 🟡 🟢 🔵 🟣 🟠</h2>
 
-  <h3>❄️ Building things from the ground up. ❄️</h3>
+  <h3>Building things from the ground up.</h3>
 
   <p>
-    Software developer interested in systems programming, low-level development<br/>
-    and creating useful tools. Currently learning Rust.
+    Software developer interested in systems programming,<br/>
+    low-level development and creating useful tools.
   </p>
 
-  <p>🎄 ✨ ☃️ ✨ 🎄 ✨ ☃️ ✨ 🎄</p>
+  <p>❄️ &nbsp; Currently learning Rust &nbsp; ❄️</p>
 
 </div>
 
 ---
 
-## ❄️ `$ whoami`
+## `$ whoami`
 
 ```text
 Name       : 2bytes
@@ -26,14 +26,14 @@ Role       : Software Developer
 Interests  : Systems programming, CLI tools, low-level development
 Learning   : Rust
 Languages  : C, C++, C#, Rust
-Philosophy : Understand how things work. Build them yourself.
+Mindset    : Learn by building. Understand the details.
 ```
 
-I enjoy building tools, exploring the low-level side of programming, and learning by creating real projects.
+I enjoy exploring how software works under the hood and turning what I learn into practical projects.
 
 <div align="center">
 
-  🔴 🟡 🟢 🔵 🟣 🟠 🔴 🟡 🟢 🔵 🟣 🟠
+  ❄️　✨　❄️　✨　❄️
 
 </div>
 
@@ -52,45 +52,43 @@ I enjoy building tools, exploring the low-level side of programming, and learnin
 
 ### 🩺 [RepoMedic](https://github.com/ilyashulga13/RepoMedic)
 
-A CLI tool written in C# that checks GitHub repository health and calculates a score out of 100.
+A C# CLI tool that checks GitHub repository health and gives it a score out of 100.
 
-- Repository quality checks
-- Configurable through `.repomedic.json`
-- Pro mode for automation
+- Checks important repository files and settings
+- Supports custom configuration through `.repomedic.json`
+- Includes a Pro mode for automation
 - Published on NuGet
 
-**Tech:** C# · .NET · Octokit
+`C#` · `.NET` · `Octokit`
 
 ### 🦀 [rust-journey](https://github.com/ilyashulga13/rust-journey)
 
-My journey learning Rust from scratch.
+A place where I document my progress learning Rust.
 
-- Working through the official Rust Book
-- Exploring ownership, borrowing and memory safety
-- Building projects along the way
+- Following the official Rust Book
+- Practicing ownership and borrowing
+- Exploring memory safety and systems programming
 
-**Tech:** Rust
+`Rust`
 
 ---
 
-<div align="center">
-
-  🎄 ✨ 🔴 ✨ 🟢 ✨ 🔵 ✨ 🟡 ✨ 🎄
-
-</div>
-
 ## 🧡 Languages & Technologies
 
-### Favorite languages
+**Languages**
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust&theme=dark" alt="Favorite languages"/>
+
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust&theme=dark" alt="Programming languages"/>
+
 </div>
 
-### Tools & technologies
+**Tools & technologies**
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,python,js,html,css,git,docker,bash,powershell,vscode,visualstudio&theme=dark" alt="Tech stack"/>
+
+  <img src="https://skillicons.dev/icons?i=dotnet,python,js,html,css,git,docker,bash,powershell,vscode,visualstudio&theme=dark" alt="Tools and technologies"/>
+
 </div>
 
 ---
@@ -121,12 +119,12 @@ My journey learning Rust from scratch.
 
 ---
 
-## ⛄ Currently
+## ⛄ What I'm working on
 
-- 📖 Learning Rust and working through the Rust Book.
-- ⚙️ Exploring systems programming and low-level concepts.
-- 🛠️ Improving my existing projects.
-- 💡 Building software to understand how things work internally.
+- Learning Rust and exploring systems programming.
+- Improving my existing projects.
+- Understanding memory management and low-level concepts.
+- Building things to learn how they work internally.
 
 ---
 
@@ -144,7 +142,7 @@ My journey learning Rust from scratch.
 
   <br/><br/>
 
-  <img src="https://komarev.com/ghpvc/?username=ilyashulga13&color=FF8C00&style=flat-square&label=PROFILE+VISITORS" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=ilyashulga13&color=FF8C00&style=flat-square&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
@@ -152,10 +150,10 @@ My journey learning Rust from scratch.
 
 <div align="center">
 
-  <h3>🎄 Happy Holidays! ❄️</h3>
+  <h3>❄️ Happy Holidays! 🎄</h3>
 
   <p><i>Always learning. Always building.</i></p>
 
-  <h2>🔴 🟡 🟢 🔵 🟣 🟠 🔴 🟡 🟢 🔵 🟣 🟠</h2>
+  <h2>🔴 🟡 🟢 🔵 🟣 🟠</h2>
 
 </div>
