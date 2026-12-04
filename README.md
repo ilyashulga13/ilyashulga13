@@ -115,14 +115,14 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 <div align="center">
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=ilyashulga13&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF8C00&icon_color=FF8C00&text_color=c9d1d9"
-    height="165"
+    src="https://github-stats-extended.vercel.app/api?username=ilyashulga13&show_icons=true&hide_border=true&bg_color=0d1117&title_color=FF8C00&icon_color=FF8C00&text_color=c9d1d9"
+    height="180"
     alt="GitHub statistics"
   />
 
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyashulga13&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF8C00&text_color=c9d1d9"
-    height="165"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ilyashulga13&layout=compact&hide_border=true&bg_color=0d1117&title_color=FF8C00&text_color=c9d1d9"
+    height="180"
     alt="Most used languages"
   />
 
@@ -192,5 +192,7 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
   <h3>❄️ Happy Holidays! 🎄</h3>
 
   <p><i>Keep building. Keep learning. Keep exploring.</i></p>
+
+  <sub>Made with curiosity and a little bit of code.</sub>
 
 </div>
