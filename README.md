@@ -225,8 +225,6 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 
   <p><i>Keep building. Keep learning. Keep exploring.</i></p>
 
-  <p>Made with curiosity, code and a little help from Byte.</p>
-
   <sub>2bytes · 2026</sub>
 
 </div>
