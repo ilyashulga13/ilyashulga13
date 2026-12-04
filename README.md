@@ -1,9 +1,17 @@
 
 <div align="center">
 
-  <img src="./assets/christmas-lights.gif" width="100%" alt="Christmas lights"/>
+  <img
+    src="./assets/christmas-lights.gif"
+    width="100%"
+    alt="Christmas lights"
+  />
 
-  <img src="./assets/2bytes-winter-banner.gif" width="100%" alt="Winter night with falling snow"/>
+  <img
+    src="./assets/2bytes-swiss-winter.png"
+    width="100%"
+    alt="Byte the fox in a cozy developer workspace overlooking the Swiss Alps"
+  />
 
   <h1>Hey, I'm 2bytes 👋</h1>
 
@@ -24,12 +32,13 @@
 
 ```text
 Name       : 2bytes
+Mascot     : Byte the Fox
 Focus      : Software Development
 Interests  : Systems Programming, Low-level Development
 Languages  : C, C++, C#, Rust, JavaScript, Java
 Web        : HTML, CSS
 Scripting  : PowerShell, Bash
-Tools      : Docker, Git, GitHub
+Tools      : Docker, Git, GitHub, Linux
 Goal       : Build useful things and understand how they work
 ```
 
@@ -80,7 +89,10 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,rust,js,java&theme=dark" alt="C, C++, C#, Rust, JavaScript and Java"/>
+  <img
+    src="https://skillicons.dev/icons?i=c,cpp,cs,rust,js,java&theme=dark"
+    alt="C, C++, C#, Rust, JavaScript and Java"
+  />
 
 </div>
 
@@ -88,7 +100,10 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML and CSS"/>
+  <img
+    src="https://skillicons.dev/icons?i=html,css&theme=dark"
+    alt="HTML and CSS"
+  />
 
 </div>
 
@@ -96,7 +111,10 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=powershell,bash&theme=dark" alt="PowerShell and Bash"/>
+  <img
+    src="https://skillicons.dev/icons?i=powershell,bash&theme=dark"
+    alt="PowerShell and Bash"
+  />
 
 </div>
 
@@ -104,7 +122,10 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 
 <div align="center">
 
-  <img src="https://skillicons.dev/icons?i=docker,dotnet,git,github,visualstudio,vscode,linux&theme=dark" alt="Docker, .NET, Git, GitHub, Visual Studio, VS Code and Linux"/>
+  <img
+    src="https://skillicons.dev/icons?i=docker,dotnet,git,github,visualstudio,vscode,linux&theme=dark"
+    alt="Docker, .NET, Git, GitHub, Visual Studio, VS Code and Linux"
+  />
 
 </div>
 
@@ -156,7 +177,8 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 - 🦀 Learning Rust and systems programming.
 - 🔧 Improving my C# and .NET skills.
 - 🐳 Exploring Docker and containerization.
-- 🧠 Exploring how software works under the hood.
+- 🐧 Exploring Linux and development environments.
+- 🧠 Learning software architecture and clean code.
 - 🛠️ Building and maintaining personal projects.
 
 ---
@@ -166,20 +188,32 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 <div align="center">
 
   <a href="https://github.com/ilyashulga13">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img
+      src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"
+      alt="GitHub"
+    />
   </a>
 
   <a href="https://github.com/ilyashulga13/RepoMedic">
-    <img src="https://img.shields.io/badge/RepoMedic-FF8C00?style=for-the-badge&logo=github&logoColor=white" alt="RepoMedic"/>
+    <img
+      src="https://img.shields.io/badge/RepoMedic-FF8C00?style=for-the-badge&logo=github&logoColor=white"
+      alt="RepoMedic"
+    />
   </a>
 
   <a href="https://www.nuget.org/packages/RepoMedic">
-    <img src="https://img.shields.io/badge/NuGet-004880?style=for-the-badge&logo=nuget&logoColor=white" alt="NuGet"/>
+    <img
+      src="https://img.shields.io/badge/NuGet-004880?style=for-the-badge&logo=nuget&logoColor=white"
+      alt="NuGet"
+    />
   </a>
 
   <br/><br/>
 
-  <img src="https://komarev.com/ghpvc/?username=ilyashulga13&style=flat-square&color=FF8C00&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img
+    src="https://komarev.com/ghpvc/?username=ilyashulga13&style=flat-square&color=FF8C00&label=PROFILE+VIEWS"
+    alt="Profile views"
+  />
 
 </div>
 
@@ -187,12 +221,12 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 
 <div align="center">
 
-  <img src="./assets/christmas-lights.gif" width="100%" alt="Christmas lights"/>
-
-  <h3>❄️ Happy Holidays! 🎄</h3>
+  <h3>❄️ Thanks for stopping by! 🦊</h3>
 
   <p><i>Keep building. Keep learning. Keep exploring.</i></p>
 
-  <sub>Made with curiosity and a little bit of code.</sub>
+  <p>Made with curiosity, code and a little help from Byte.</p>
+
+  <sub>2bytes · 2026</sub>
 
 </div>
