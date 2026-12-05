@@ -225,7 +225,7 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 
 <div align="center">
 
-  <h3>❄️ Thanks for stopping by! 🦊</h3>
+  <h3>❄️ Thanks for stopping by! ❄️</h3>
 
   <p><i>Keep building. Keep learning. Keep exploring.</i></p>
 
