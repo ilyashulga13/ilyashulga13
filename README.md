@@ -143,7 +143,11 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 
   
 
-
+<img
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=ilyashulga13&layout=compact&langs_count=6&exclude_repo=FoxMarket,FoxNews&hide_border=true&bg_color=0d1117&title_color=FF8C00&text_color=c9d1d9"
+  height="240"
+  alt="Most used languages"
+/>
 
 
 
