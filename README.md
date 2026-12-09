@@ -148,7 +148,6 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
   height="240"
   alt="Most used languages"
 />
-!IMPORTANT! Right now, HTML and JS take up a lot, but this will be fixed soon!
 
 
   <br/>
