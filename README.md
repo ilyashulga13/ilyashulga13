@@ -1,4 +1,3 @@
-
 <div align="center">
 
   <img
@@ -30,17 +29,18 @@
 
 ## `$ whoami`
 
-```text
+<pre>
 Name       : 2bytes
 Mascot     : Byte the Fox
 Focus      : Software Development
 Interests  : Systems Programming, Low-level Development
 Languages  : C, C++, C#, Rust, JavaScript, Java
 Web        : HTML, CSS
+UI         : .NET MAUI, WinUI
 Scripting  : PowerShell, Bash
 Tools      : Docker, Git, GitHub, Linux
 Goal       : Build useful things and understand how they work
-```
+</pre>
 
 I'm a developer who enjoys understanding how things work under the hood.
 
@@ -103,6 +103,21 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
   <img
     src="https://skillicons.dev/icons?i=html,css&theme=dark"
     alt="HTML and CSS"
+  />
+
+</div>
+
+### UI Frameworks
+
+<div align="center">
+
+  <img
+    src="https://img.shields.io/badge/.NET%20MAUI-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"
+    alt=".NET MAUI"
+  />
+  <img
+    src="https://img.shields.io/badge/WinUI-0078D4?style=for-the-badge&logo=windows&logoColor=white"
+    alt="WinUI"
   />
 
 </div>
@@ -181,6 +196,8 @@ My learning journey with Rust. A collection of experiments, exercises and notes 
 
 - 🦀 Learning Rust and systems programming.
 - 🔧 Improving my C# and .NET skills.
+- 📱 Building cross-platform apps with .NET MAUI.
+- 🪟 Building Windows desktop apps with WinUI.
 - 🐳 Exploring Docker and containerization.
 - 🐧 Exploring Linux and development environments.
 - 🧠 Learning software architecture and clean code.
